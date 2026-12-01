@@ -1,0 +1,17 @@
+{
+  "name": "pi-verify-on-write",
+  "version": "0.1.0",
+  "description": "Pi extension: run the project's build/type check right after the agent writes a source file, and put the result in front of the model.",
+  "type": "module",
+  "main": "src/index.ts",
+  "license": "MIT",
+  "scripts": {
+    "test": "bun test",
+    "test:watch": "bun test --watch"
+  },
+  "keywords": ["pi", "pi-extension", "agents", "verify", "go", "rust", "typescript"],
+  "devDependencies": {},
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*"
+  }
+}
